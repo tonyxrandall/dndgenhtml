@@ -1,0 +1,40 @@
+
+body {
+  background: #0f0f16;
+  color: #e8e4d9;
+  font-family: serif;
+  padding: 20px;
+}
+#app {
+  max-width: 1000px;
+  margin: auto;
+}
+#controls {
+  background: #f7ecd2;
+  color: #3a2c17;
+  padding: 15px;
+  border-radius: 12px;
+  border: 2px solid #c9a86a;
+  margin-bottom: 25px;
+}
+#controls label {
+  display: block;
+  margin: 8px 0;
+}
+button {
+  margin: 8px 0;
+  padding: 8px 12px;
+  background: #c49c58;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover {
+  background: #ddb270;
+}
+#characterOutput {
+  background: #151521;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #444;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DND Character Generator (HTML Version)</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app">
+  <h1>The Guild Scribe's Character Scroll</h1>
+
+  <section id="controls">
+    <h2>Summoning Ritual</h2>
+
+    <label>Gender:
+      <select id="genderSelect"></select>
+    </label>
+
+    <label>Race:
+      <select id="raceSelect"></select>
+    </label>
+
+    <label>Class:
+      <select id="classSelect"></select>
+    </label>
+
+    <label>Level:
+      <select id="levelSelect"></select>
+    </label>
+
+    <button id="fullyRandomBtn">Fully Random Hero</button>
+    <button id="useSettingsBtn">Use My Settings</button>
+    <button id="rerollNameBtn">Re-roll Stats & Story (Keep Name)</button>
+  </section>
+
+  <section id="characterOutput">
+    <p>Use the controls to summon a hero.</p>
+  </section>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

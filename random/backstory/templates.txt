@@ -1,0 +1,1 @@
+{name} was a {adjective} {race} {clazz} who once lived in {hometown}. After {p_subj} {lifeEvent}, the world changed forever. Now, {p_subj} seeks to {motivation}.
